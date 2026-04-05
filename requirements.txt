@@ -1,0 +1,3 @@
+aiosqlite
+python-telegram-bot>=20
+tzdata
